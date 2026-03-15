@@ -1,12 +1,7 @@
 <h1 align="center">Hi 👋, I'm Vivek Rawat</h1>
 <h3 align="center">Full Stack Developer , Keen about AI, Blockchain Enthusiast</h3>
 
-- 🔭 I’m currently working on **Google Clone**
-
-- 📝 I regularly write articles on [devfolio,notion](devfolio,notion)
-
 - 📫 How to reach me **rawatvivek2603@gmail.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://instagram.com/a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="a" height="30" width="40" /></a>
