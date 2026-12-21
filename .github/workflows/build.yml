@@ -1,0 +1,31 @@
+name: Update profile card
+
+on:
+  schedule:
+    - cron: "23 0 * * *" # daily: the Uptime row changes every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build.mjs, ascii.txt, .github/workflows/build.yml]
+
+permissions:
+  contents: write
+
+concurrency: profile-card
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: node build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the cards if they changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg
+          git diff --staged --quiet || { git commit -m "chore: update profile card"; git push; }

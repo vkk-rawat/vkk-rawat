@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="510px" font-size="16px">
+<style>
+@font-face {
+font-family: 'ConsolasFallback';
+src: local('Consolas');
+size-adjust: 109%;
+}
+.key {fill: #4d7c0f;}
+.dim {fill: #b8b8b3;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="510px" fill="#ffffff" rx="15"/>
+<text fill="#57606a">
+<tspan x="15" y="30">         :=*%%%%%%%%%%%%%%%%+-</tspan>
+<tspan x="15" y="50">       :*%%%%%%%%%%%%%%%%%%%%%#=:</tspan>
+<tspan x="15" y="70">     :*%%%%%%%%%%%%%%%%%%%%%%%%%%+</tspan>
+<tspan x="15" y="90">   :#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%+</tspan>
+<tspan x="15" y="110">  =%%%%%%%%%%%%%%%%%%%%%%%%%%%%##*+=.</tspan>
+<tspan x="15" y="130"> =#%%%%%%@%%%%%%%%%%%%%%%%%%%*+===+:=</tspan>
+<tspan x="15" y="150"> %%%%%%%%@%%%%%%%%%%%%%%%%%#+=====+= =</tspan>
+<tspan x="15" y="170">:#%%%%%%%%%%%%%%%%%%%%%%%%#====+==== :</tspan>
+<tspan x="15" y="190">:#%%%%%%##=#*#%%%%%%%%%%+-:-+=+=+==+.=</tspan>
+<tspan x="15" y="210"> %%%%%%*-=-+--#%%%%%%%**-:::--=++==+:=</tspan>
+<tspan x="15" y="230"> #%%%%%-----*++##+##==-=-==-:::==+=*-.</tspan>
+<tspan x="15" y="250">  #%%%%=:###@#---:=::::=#@=-#::=-*=++</tspan>
+<tspan x="15" y="270">  =#%%%*+:::=+:::...:....--..:-*=*=##</tspan>
+<tspan x="15" y="290">   +#%%%#+-:::..............:-=+*=--</tspan>
+<tspan x="15" y="310">   .#=#%%#*-......=.......::-=+-#*:</tspan>
+<tspan x="15" y="330">    .*:+%#**:............::**=-:#::</tspan>
+<tspan x="15" y="350">        +.=#*-...........:#+-*.=</tspan>
+<tspan x="15" y="370">         ..=-*##-.....::: :-</tspan>
+<tspan x="15" y="390">           + +::--:::::..=</tspan>
+<tspan x="15" y="410">          :..::::::::..... .:</tspan>
+<tspan x="15" y="430">       .::  .:::...........  ...</tspan>
+<tspan x="15" y="450">    :-.  .:::::::............  ...</tspan>
+<tspan x="15" y="470"> . ......:.::::::...........:......:.</tspan>
+<tspan x="15" y="490">:...............::..:::....:..........</tspan>
+</text>
+<text fill="#24292f">
+<tspan x="390" y="30">vivek@rawat -————————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="50"><tspan class="dim">. </tspan><tspan class="key">Role</tspan>:<tspan class="dim"> ............................... </tspan>Full Stack Developer</tspan>
+<tspan x="390" y="70"><tspan class="dim">. </tspan><tspan class="key">Interests</tspan>:<tspan class="dim"> ................................ </tspan>AI, Blockchain</tspan>
+<tspan x="390" y="90"><tspan class="dim">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dim"> ........................ </tspan>3 years, 4 months, 6 days</tspan>
+<tspan x="390" y="110"><tspan class="dim">. </tspan></tspan>
+<tspan x="390" y="130">- Languages and Tools -——————————————————————————————————-—-</tspan>
+<tspan x="390" y="150"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan>:<tspan class="dim"> ..... </tspan>C++, Java, JavaScript, TypeScript, Python</tspan>
+<tspan x="390" y="170"><tspan class="dim">. </tspan><tspan class="key">Frontend</tspan>:<tspan class="dim"> ........ </tspan>React, Tailwind, Bootstrap, HTML5, CSS3</tspan>
+<tspan x="390" y="190"><tspan class="dim">. </tspan><tspan class="key">Backend</tspan>:<tspan class="dim"> ....... </tspan>Node.js, Express, NestJS, Spring, GraphQL</tspan>
+<tspan x="390" y="210"><tspan class="dim">. </tspan><tspan class="key">Data</tspan>:<tspan class="dim"> ........... </tspan>MongoDB, MySQL, PostgreSQL, Redis, Kafka</tspan>
+<tspan x="390" y="230"><tspan class="dim">. </tspan><tspan class="key">Cloud</tspan>:<tspan class="dim"> ...................... </tspan>AWS, Azure, Firebase, Heroku</tspan>
+<tspan x="390" y="250"><tspan class="dim">. </tspan><tspan class="key">DevOps</tspan>:<tspan class="dim"> ............................. </tspan>Docker, Jenkins, Git</tspan>
+<tspan x="390" y="270"><tspan class="dim">. </tspan><tspan class="key">Tooling</tspan>:<tspan class="dim"> ............................ </tspan>Babel, Jest, Postman</tspan>
+<tspan x="390" y="290"><tspan class="dim">. </tspan><tspan class="key">Design</tspan>:<tspan class="dim"> ................................. </tspan>Figma, Photoshop</tspan>
+<tspan x="390" y="310"><tspan class="dim">. </tspan><tspan class="key">3D</tspan>:<tspan class="dim"> ....................................... </tspan>Blender, Unity</tspan>
+<tspan x="390" y="330"><tspan class="dim">. </tspan></tspan>
+<tspan x="390" y="350">- Contact -——————————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="370"><tspan class="dim">. </tspan><tspan class="key">Email</tspan>:<tspan class="dim"> .......................... </tspan>rawatvivek2603@gmail.com</tspan>
+<tspan x="390" y="390"><tspan class="dim">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dim"> ........................................ </tspan>vkk-rawat</tspan>
+<tspan x="390" y="410"><tspan class="dim">. </tspan><tspan class="key">Instagram</tspan>:<tspan class="dim"> ............................................ </tspan>@a</tspan>
+<tspan x="390" y="430"><tspan class="dim">. </tspan></tspan>
+<tspan x="390" y="450">- GitHub Stats -—————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="470"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dim"> ............... </tspan>126 | <tspan class="key">Stars</tspan>:<tspan class="dim"> .................... </tspan>0</tspan>
+<tspan x="390" y="490"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan>:<tspan class="dim"> ............. </tspan>178 | <tspan class="key">Followers</tspan>:<tspan class="dim"> ............... </tspan>15</tspan>
+</text>
+</svg>
